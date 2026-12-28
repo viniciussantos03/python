@@ -1,3 +1,3 @@
 nome = input('Qual é o seu nome?')
 
-print('Olá, é um prazer te conhecer', nome)
+print('Olá, é um prazer te conhecernome, {}!'.format(nome))
